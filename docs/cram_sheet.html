@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Robotics (STEM Level 2) Quick Formula & Concept Sheet</title>
+<style>
+@page {
+  size: A4;
+  margin: 12mm 13mm 13mm 13mm;
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 9px;
+    color: #64748b;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', 'Calibri', Arial, sans-serif;
+  font-size: 10.0pt;
+  line-height: 1.46;
+  color: #1e293b;
+  margin: 0;
+  padding: 0;
+}
+.hero {
+  border: 2px solid #0f766e;
+  background: linear-gradient(135deg, #f0fdfa 0%, #ecfeff 100%);
+  border-radius: 10px;
+  padding: 13px 18px;
+  margin-bottom: 12px;
+}
+.hero h1 {
+  margin: 0 0 4px 0;
+  font-size: 19px;
+  color: #0f3f3c;
+}
+.hero .sub {
+  font-size: 10.8pt;
+  color: #0f766e;
+  font-weight: 600;
+}
+.hero .meta {
+  margin-top: 5px;
+  font-size: 9.2pt;
+  color: #334155;
+}
+h2.mod {
+  background: #0f3f3c;
+  color: #ffffff;
+  padding: 6px 13px;
+  border-radius: 6px;
+  font-size: 13pt;
+  margin: 13px 0 8px 0;
+  page-break-after: avoid;
+}
+h3 {
+  color: #0f766e;
+  border-bottom: 2px solid #99f6e4;
+  padding-bottom: 2px;
+  margin: 11px 0 6px 0;
+  font-size: 11.1pt;
+  page-break-after: avoid;
+}
+h4 {
+  margin: 9px 0 5px 0;
+  font-size: 10.3pt;
+  color: #0f172a;
+  page-break-after: avoid;
+}
+p { margin: 4px 0 6px 0; }
+ul, ol { margin: 3px 0 7px 0; padding-left: 19px; }
+li { margin-bottom: 3px; }
+code {
+  font-family: 'Consolas', 'Courier New', monospace;
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-size: 9.2pt;
+}
+pre {
+  font-family: 'Consolas', 'Courier New', monospace;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-size: 8.9pt;
+  line-height: 1.42;
+  white-space: pre-wrap;
+  margin: 6px 0 9px 0;
+  page-break-inside: avoid;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6px 0 10px 0;
+  font-size: 9.3pt;
+}
+th {
+  background: #0f766e;
+  color: #ffffff;
+  padding: 5px 8px;
+  text-align: left;
+  border: 1px solid #0d9488;
+}
+td {
+  padding: 5px 8px;
+  border: 1px solid #cbd5e1;
+  vertical-align: top;
+}
+tr { page-break-inside: avoid; }
+tr:nth-child(even) td { background: #f8fafc; }
+
+.analogy {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 5px solid #2563eb;
+  border-radius: 6px;
+  padding: 7px 11px;
+  margin: 6px 0;
+  page-break-inside: avoid;
+}
+.math-box {
+  background: #fefce8;
+  border: 1px solid #fde047;
+  border-left: 5px solid #ca8a04;
+  border-radius: 6px;
+  padding: 7px 11px;
+  margin: 6px 0;
+  page-break-inside: avoid;
+}
+.trap {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-left: 5px solid #dc2626;
+  border-radius: 6px;
+  padding: 7px 11px;
+  margin: 6px 0;
+  page-break-inside: avoid;
+}
+.practice-card {
+  border: 1.5px solid #0f766e;
+  border-radius: 7px;
+  margin: 8px 0 10px 0;
+  background: #ffffff;
+  page-break-inside: avoid;
+}
+.practice-head {
+  background: #ecfdf5;
+  border-bottom: 1px solid #a7f3d0;
+  padding: 5px 11px;
+  font-weight: 700;
+  color: #064e3b;
+}
+.practice-body {
+  padding: 7px 11px;
+  background: #ffffff;
+}
+.fig-wrap {
+  text-align: center;
+  margin: 7px 0;
+  padding: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  page-break-inside: avoid;
+}
+.fig-cap {
+  font-size: 8.8pt;
+  color: #475569;
+  font-weight: 600;
+  margin-top: 3px;
+}
+.page-break { page-break-before: always; }
+.formula-pill {
+  display: inline-block;
+  background: #ecfeff;
+  border: 1px solid #06b6d4;
+  color: #0e7490;
+  font-family: 'Consolas', monospace;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 5px;
+  margin: 2px 0;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>STEM Level 2 Robotics &mdash; Quick Formula &amp; Concept Sheet</h1>
+  <div class="sub">Essential Architecture Rules, Equations, RTOS Design Habits &amp; Vision Safety Checklist</div>
+</div>
+
+<table>
+  <tr><th>Subject Area</th><th>Core Formulas &amp; Rules to Remember</th><th>Key Engineering Takeaways</th></tr>
+  <tr><td><strong>Arduino Uno vs ESP32</strong></td><td>Uno: 8-bit 1-core, 16 MHz, 2 KB SRAM, 5 V<br>ESP32: 32-bit dual-core, 240 MHz, ~512 KB SRAM, 3.3 V</td><td>Flash keeps code off-power (firmware); SRAM holds runtime variables &amp; RTOS task stacks. 2 KB SRAM is too small for multi-task stacks.</td></tr>
+  <tr><td><strong>ESP32 Boot Pins</strong></td><td>Strapping pins: <code>GPIO 0, 2, 12, 15</code></td><td>Pulling <code>GPIO 0 LOW</code> at power-on enters UART Bootloader / Download Mode instead of running Flash firmware.</td></tr>
+  <tr><td><strong>PWM &amp; Motor Driver</strong></td><td>8-bit: <code>0..255</code>, <code>Duty % = (val/255)&times;100%</code><br><code>f_PWM = Timer Tick Frequency / Period</code></td><td>Remove <code>ENA / ENB</code> enable jumper caps on L298N before connecting MCU PWM speed pins.</td></tr>
+  <tr><td><strong>Electrical Protection</strong></td><td>LED Resistor: <code>R = (V_pin - V_LED) / I</code><br>Divider: <code>V_out = V_in &times; R2 / (R1 + R2)</code></td><td>Convert mA to A before dividing! Always tie Common Ground (<code>GND</code>) for a 0 V reference. Never feed 5 V directly into 3.3 V ESP32 pins.</td></tr>
+  <tr><td><strong>OS &amp; Scheduling</strong></td><td>3 Core OS Jobs: Scheduling, Resource Mgmt, Drivers<br>Higher priority number preempts lower</td><td>GPOS optimizes throughput (desktop); RTOS guarantees deterministic deadlines. Resource management protects shared I2C/SPI/UART/SD buses.</td></tr>
+  <tr><td><strong>Super Loop vs RTOS</strong></td><td>Slow blocking tasks cause missed deadlines in <code>while(1)</code></td><td>Preemptive RTOS saves context on task stack so paused low-priority tasks resume seamlessly. Super Loop still wins on tiny RAM / ultra-fast / simple tasks.</td></tr>
+  <tr><td><strong>FreeRTOS Firmware</strong></td><td><code>vTaskDelay(pdMS_TO_TICKS(ms))</code><br><code>vTaskDelayUntil(&amp;lastWake, periodTicks)</code></td><td>Avoid Arduino <code>delay()</code> inside tasks; use <code>vTaskDelayUntil</code> to prevent execution-time drift; mark shared globals <code>volatile</code>; avoid <code>=</code> inside <code>if</code>; give <code>Serial.printf()</code> <code>4096 B</code> stack; Safety Prio &gt; PID Prio &gt; Logging Prio.</td></tr>
+  <tr><td><strong>Kinematics &amp; Sensors</strong></td><td><code>v = (v_L + v_R) / 2</code> &nbsp;|&nbsp; <code>&omega; = (v_R - v_L) / W</code><br><code>d = (t &times; 0.0343) / 2</code> &nbsp;|&nbsp; <code>thresh = (min + max) / 2</code></td><td>Robot curves toward the slower wheel. Ultrasonic echoes measure round-trip time (divide by 2). <code>map()</code> to <code>0..1000</code> normalizes all 8 IR sensors evenly.</td></tr>
+  <tr><td><strong>OpenCV &amp; Road AI</strong></td><td><code>cv2.imread()</code> &rarr; BGR (3 ch), Gray &rarr; 1 ch; Mask &rarr; <code>0 / 255</code><br><code>norm_col = (avg_col - W/2) / W</code></td><td>HSV isolates Hue from sunlight shadows. Split train/test BEFORE fitting scalers/encoders to prevent Data Leakage. Guard empty lane arrays with <code>if len(cols) == 0:</code>. Watch <code>FN</code> &amp; <strong>Recall</strong> on imbalanced safety data!</td></tr>
+</table>
+
+</body>
+</html>
